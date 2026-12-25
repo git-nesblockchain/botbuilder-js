@@ -31,7 +31,7 @@
     "@azure/identity": "^4.4.1",
     "@azure/msal-node": "^2.13.1",
     "@types/jsonwebtoken": "9.0.6",
-    "axios": "^1.13.1",
+    "axios": "^1.22.0",
     "base64url": "^3.0.0",
     "botbuilder-stdlib": "4.1.6",
     "botframework-schema": "4.1.6",
@@ -42,7 +42,7 @@
     "node-fetch": "^2.7.0",
     "openssl-wrapper": "^0.3.4",
     "rsa-pem-from-mod-exp": "^0.8.6",
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^18.19.123",
